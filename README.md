@@ -6,4 +6,4 @@ I like building things both on my computer and on my desk.
   <a href="https://freddyka.itch.io/32x32-top-down-character-animation-pack"><img src="images/characters.gif" width="27.7%" alt="The 19 animated pixel art characters in my itch.io pack"></a>
 </p>
 
-[ibuiltstuff.com](https://ibuiltstuff.com)
+I keep most of my projects private. If you’re curious about what I’m working on, I share demos, videos and behind-the-scenes progress on [ibuiltstuff.com](https://ibuiltstuff.com).
